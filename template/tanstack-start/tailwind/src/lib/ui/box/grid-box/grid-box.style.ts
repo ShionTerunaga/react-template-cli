@@ -1,6 +1,5 @@
 import { classMerger } from "ts-utility-kit/merger";
 
-// Tailwind class maps replacing vanilla-extract style/styleVariants
 export const gridBoxGap = {
     smallGap: "gap-[8px]", // 8px
     medium: "gap-[16px]", // 16px

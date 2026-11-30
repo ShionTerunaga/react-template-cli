@@ -58,7 +58,8 @@ const templateEnvSchema = [
     {
         projects: [
             ["tanstack-start", "tailwind"],
-            ["tanstack-start", "vanilla-extract"]
+            ["tanstack-start", "vanilla-extract"],
+            ["tanstack-start", "stylex"]
         ],
         variables: {
             API_KEY: "https://hp-api.onrender.com/api/characters",

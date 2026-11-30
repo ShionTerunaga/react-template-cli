@@ -1,5 +1,3 @@
-// Tailwind utility class maps replacing vanilla-extract styleVariants.
-// NOTE: Width/height use arbitrary values (e.g., w-[150px]) relying on Tailwind JIT.
 export const boxVariants = {
     boxWidthStyle: {
         small: "w-[150px]",

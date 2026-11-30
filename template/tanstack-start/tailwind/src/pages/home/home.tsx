@@ -81,9 +81,9 @@ function HomeLayout() {
                                 "hover:border-blue-400",
                                 "hover:shadow-[0_10px_24px_rgba(59,130,246,0.16)]",
                             ])}
-                            to="/tanstack-query"
+                            to="/ssr"
                         >
-                            {ja.app.home.toTanstackQuery}
+                            {ja.app.home.toSsr}
                         </Link>
                     </li>
                     <li>
@@ -106,9 +106,9 @@ function HomeLayout() {
                                 "hover:border-blue-400",
                                 "hover:shadow-[0_10px_24px_rgba(59,130,246,0.16)]",
                             ])}
-                            to="/ssr"
+                            to="/tanstack-query"
                         >
-                            {ja.app.home.toSsr}
+                            {ja.app.home.toTanstackQuery}
                         </Link>
                     </li>
                 </ul>

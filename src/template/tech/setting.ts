@@ -7,7 +7,6 @@ import { selectFramework } from "@/command/tech/framework";
 import { optionCss, optionFramework } from "@/command/common/commander-option";
 import type { TechMaterial } from "../core/core-static";
 import { foundFolder } from "@/utils/found-file";
-import { techSchema } from "@/shared/tech.static";
 
 export async function resolveTemplate(): Promise<Result<TechMaterial, Error>> {
     const cliDir = path.dirname(fileURLToPath(import.meta.url));
@@ -17,11 +16,7 @@ export async function resolveTemplate(): Promise<Result<TechMaterial, Error>> {
         return frameworkResult;
     }
 
-    const availableCss =
-        frameworkResult.value === "tanstack-start"
-            ? techSchema.css.filter(({ value }) => value !== "stylex")
-            : techSchema.css;
-    const cssResult = await selectCss(await optionCss, availableCss);
+    const cssResult = await selectCss(await optionCss);
 
     if (isErr(cssResult)) {
         return cssResult;

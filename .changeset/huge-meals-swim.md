@@ -2,4 +2,4 @@
 "create-react-template": minor
 ---
 
-Add tanstack start of vanilla-extract.
+Add TanStack Start templates for Tailwind CSS, Vanilla Extract, and StyleX.
