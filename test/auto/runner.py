@@ -76,7 +76,7 @@ def get_actions():
             "css": KEYBOARD["ArrowDown"] + KEYBOARD["ArrowDown"] + KEYBOARD["Enter"],
         },
         {
-            "project_name": "tanstack-start-vanilla-extract",
+            "project_name": "tanstack-start-tailwind",
             "framework": (
                 KEYBOARD["ArrowDown"]
                 + KEYBOARD["ArrowDown"]
@@ -84,6 +84,16 @@ def get_actions():
                 + KEYBOARD["Enter"]
             ),
             "css": KEYBOARD["Enter"],
+        },
+        {
+            "project_name": "tanstack-start-vanilla-extract",
+            "framework": (
+                KEYBOARD["ArrowDown"]
+                + KEYBOARD["ArrowDown"]
+                + KEYBOARD["ArrowDown"]
+                + KEYBOARD["Enter"]
+            ),
+            "css": KEYBOARD["ArrowDown"] + KEYBOARD["Enter"],
         },
     ]
 

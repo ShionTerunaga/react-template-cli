@@ -19,7 +19,7 @@ export async function resolveTemplate(): Promise<Result<TechMaterial, Error>> {
 
     const availableCss =
         frameworkResult.value === "tanstack-start"
-            ? techSchema.css.filter(({ value }) => value === "vanilla-extract")
+            ? techSchema.css.filter(({ value }) => value !== "stylex")
             : techSchema.css;
     const cssResult = await selectCss(await optionCss, availableCss);
 

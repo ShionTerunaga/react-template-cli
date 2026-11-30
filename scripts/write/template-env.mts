@@ -56,7 +56,10 @@ const templateEnvSchema = [
         }
     },
     {
-        projects: [["tanstack-start", "vanilla-extract"]],
+        projects: [
+            ["tanstack-start", "tailwind"],
+            ["tanstack-start", "vanilla-extract"]
+        ],
         variables: {
             API_KEY: "https://hp-api.onrender.com/api/characters",
             POKEMON_API_URL: "https://pokeapi.co/api/v2/pokemon?limit=20"
