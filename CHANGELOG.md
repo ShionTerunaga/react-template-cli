@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.4.0
+
+### Minor Changes
+
+- [`84974f3`](https://github.com/ShionTerunaga/react-template-cli/commit/84974f3a83b105b2655c51adb318b0cad469b3e1)
+  Thanks [@ShionTerunaga](https://github.com/ShionTerunaga)! - Add tanstack
+  start of tailwind
+
+- [`7ff4087`](https://github.com/ShionTerunaga/react-template-cli/commit/7ff4087f51bedd031403dbbd9ba98335b35c77d8)
+  Thanks [@ShionTerunaga](https://github.com/ShionTerunaga)! - Add TanStack
+  Start templates for Tailwind CSS, Vanilla Extract, and StyleX.
+
+- [`a5a7a22`](https://github.com/ShionTerunaga/react-template-cli/commit/a5a7a2231876e861a7ef9a8e2280ac2fdfbd40a2)
+  Thanks [@ShionTerunaga](https://github.com/ShionTerunaga)! - Add tanstack
+  start of stylex
+
 ## 0.3.0
 
 ### Minor Changes
