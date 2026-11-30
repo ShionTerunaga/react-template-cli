@@ -40,7 +40,7 @@ export const commanderCore = (async function () {
         .option("-n, --name <name>", "specify the project name")
         .option(
             "--rf, --framework <framework>",
-            "framework to use (tanstack-router | next/app | next/pages)"
+            "framework to use (tanstack-router | next/app | next/pages | tanstack-start)"
         )
         .option(
             "-c,--css <css>",

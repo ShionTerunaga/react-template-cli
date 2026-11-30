@@ -160,16 +160,15 @@ information in the
 TanStack Query is already configured with a `QueryClientProvider` in `src/main.tsx`.
 The client is also available from the router context for use in route loaders.
 
-The template includes four data-fetching examples:
+The template includes three PokeAPI examples:
 
-- `/tanstack-query` and `/tanstack-query-loader` use the Harry Potter API.
+- `/pokemon-dynamic-fetch` fetches data in the browser.
 - `/pokemon-query` and `/pokemon-query-loader` use PokeAPI.
 - Query routes use the route `loader` with `ensureQueryData`, then read the prefetched
   cache with `useSuspenseQuery`.
 
 Each feature shares its query key, query function, and cache settings from its `hooks`
-directory. `VITE_API_KEY` configures the Harry Potter API, while
-`VITE_POKEMON_API_URL` configures PokeAPI. See the
+directory. `VITE_POKEMON_API_URL` configures PokeAPI. See the
 [TanStack Query documentation](https://tanstack.com/query/latest/docs/framework/react/overview)
 and the
 [Router external data loading guide](https://tanstack.com/router/latest/docs/guide/external-data-loading)

@@ -18,7 +18,8 @@ export const techSchema = {
     frameworks: [
         { label: "TanStack Router", value: "tanstack-router" },
         { label: "Next.js (App Router)", value: "next/app" },
-        { label: "Next.js (Pages Router)", value: "next/pages" }
+        { label: "Next.js (Pages Router)", value: "next/pages" },
+        { label: "TanStack Start", value: "tanstack-start" }
     ],
     css: [
         { label: "Tailwind CSS", value: "tailwind" },
