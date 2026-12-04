@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.1
+
+### Patch Changes
+
+- [`77a012d`](https://github.com/ShionTerunaga/react-template-cli/commit/77a012dac4445cc6c9eb5e7753d21630d3c7b01c)
+  Thanks [@ShionTerunaga](https://github.com/ShionTerunaga)! - storybook upgrade
+  version
+
 ## 0.4.0
 
 ### Minor Changes
