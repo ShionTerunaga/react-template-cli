@@ -8,7 +8,7 @@
         "start": "pnpm exec next start",
         "lint": "oxlint . --ignore-path .gitignore",
         "lint:fix": "oxlint . --fix --ignore-path .gitignore",
-        "typecheck": "pnpm exec tsc --noEmit",
+        "typecheck": "node ./node_modules/@typescript/native/bin/tsc --noEmit",
         "storybook": "pnpm exec storybook dev -p 6006",
         "build-storybook": "pnpm exec storybook build",
         "test": "pnpm exec vitest run",
@@ -33,7 +33,7 @@
         "vitest": "^5.0.0"
     },
     "devDependencies": {
-        "@storybook/nextjs": "^10.3.5",
+        "@storybook/nextjs": "11.0.2",
         "@types/node": "^26.5.0",
         "@types/react": "^19.3.0",
         "@types/react-dom": "^19.3.0",
@@ -43,7 +43,8 @@
         "jsdom": "^27.0.1",
         "oxlint": "^1.29.0",
         "oxlint-tsgolint": "^7.0.0",
-        "storybook": "^10.6.2",
-        "typescript": "^7.0.2"
+        "storybook": "11.0.2",
+        "@typescript/native": "npm:typescript@^7.0.2",
+        "typescript": "npm:@typescript/typescript6@^6.0.2"
     }
 }

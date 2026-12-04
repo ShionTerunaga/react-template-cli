@@ -10,7 +10,7 @@
         "lint:fix": "oxlint . --fix --ignore-path .gitignore",
         "format": "oxfmt --write .",
         "format:check": "oxfmt --check .",
-        "typecheck": "tsc --noEmit",
+        "typecheck": "node ./node_modules/@typescript/native/bin/tsc --noEmit",
         "storybook": "storybook dev -p 6006",
         "build-storybook": "storybook build",
         "test": "vitest run",
@@ -31,7 +31,7 @@
         "vitest": "^5.0.0"
     },
     "devDependencies": {
-        "@storybook/nextjs": "^10.3.5",
+        "@storybook/nextjs": "11.0.2",
         "@stylexjs/babel-plugin": "^0.19.1",
         "@stylexjs/postcss-plugin": "^0.19.1",
         "@stylexjs/unplugin": "^0.19.1",
@@ -45,7 +45,8 @@
         "oxfmt": "^0.53.0",
         "oxlint": "^1.29.0",
         "oxlint-tsgolint": "^7.0.0",
-        "storybook": "^10.6.2",
-        "typescript": "^7.0.2"
+        "storybook": "11.0.2",
+        "@typescript/native": "npm:typescript@^7.0.2",
+        "typescript": "npm:@typescript/typescript6@^6.0.2"
     }
 }

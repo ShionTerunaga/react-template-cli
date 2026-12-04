@@ -8,106 +8,113 @@
 // You should NOT make any changes in this file as it will be overwritten.
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
-import { Route as rootRouteImport } from "./routes/__root";
-import { Route as PokemonQueryLoaderRouteImport } from "./routes/pokemon-query-loader";
-import { Route as PokemonQueryRouteImport } from "./routes/pokemon-query";
-import { Route as PokemonDynamicFetchRouteImport } from "./routes/pokemon-dynamic-fetch";
-import { Route as IndexRouteImport } from "./routes/index";
+import { Route as rootRouteImport } from './routes/__root'
+import { Route as PokemonQueryLoaderRouteImport } from './routes/pokemon-query-loader'
+import { Route as PokemonQueryRouteImport } from './routes/pokemon-query'
+import { Route as PokemonDynamicFetchRouteImport } from './routes/pokemon-dynamic-fetch'
+import { Route as IndexRouteImport } from './routes/index'
 
 const PokemonQueryLoaderRoute = PokemonQueryLoaderRouteImport.update({
-    id: "/pokemon-query-loader",
-    path: "/pokemon-query-loader",
-    getParentRoute: () => rootRouteImport,
-} as any);
+  id: '/pokemon-query-loader',
+  path: '/pokemon-query-loader',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PokemonQueryRoute = PokemonQueryRouteImport.update({
-    id: "/pokemon-query",
-    path: "/pokemon-query",
-    getParentRoute: () => rootRouteImport,
-} as any);
+  id: '/pokemon-query',
+  path: '/pokemon-query',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PokemonDynamicFetchRoute = PokemonDynamicFetchRouteImport.update({
-    id: "/pokemon-dynamic-fetch",
-    path: "/pokemon-dynamic-fetch",
-    getParentRoute: () => rootRouteImport,
-} as any);
+  id: '/pokemon-dynamic-fetch',
+  path: '/pokemon-dynamic-fetch',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
-    id: "/",
-    path: "/",
-    getParentRoute: () => rootRouteImport,
-} as any);
+  id: '/',
+  path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
-    "/": typeof IndexRoute;
-    "/pokemon-dynamic-fetch": typeof PokemonDynamicFetchRoute;
-    "/pokemon-query": typeof PokemonQueryRoute;
-    "/pokemon-query-loader": typeof PokemonQueryLoaderRoute;
+  '/': typeof IndexRoute
+  '/pokemon-dynamic-fetch': typeof PokemonDynamicFetchRoute
+  '/pokemon-query': typeof PokemonQueryRoute
+  '/pokemon-query-loader': typeof PokemonQueryLoaderRoute
 }
 export interface FileRoutesByTo {
-    "/": typeof IndexRoute;
-    "/pokemon-dynamic-fetch": typeof PokemonDynamicFetchRoute;
-    "/pokemon-query": typeof PokemonQueryRoute;
-    "/pokemon-query-loader": typeof PokemonQueryLoaderRoute;
+  '/': typeof IndexRoute
+  '/pokemon-dynamic-fetch': typeof PokemonDynamicFetchRoute
+  '/pokemon-query': typeof PokemonQueryRoute
+  '/pokemon-query-loader': typeof PokemonQueryLoaderRoute
 }
 export interface FileRoutesById {
-    __root__: typeof rootRouteImport;
-    "/": typeof IndexRoute;
-    "/pokemon-dynamic-fetch": typeof PokemonDynamicFetchRoute;
-    "/pokemon-query": typeof PokemonQueryRoute;
-    "/pokemon-query-loader": typeof PokemonQueryLoaderRoute;
+  __root__: typeof rootRouteImport
+  '/': typeof IndexRoute
+  '/pokemon-dynamic-fetch': typeof PokemonDynamicFetchRoute
+  '/pokemon-query': typeof PokemonQueryRoute
+  '/pokemon-query-loader': typeof PokemonQueryLoaderRoute
 }
 export interface FileRouteTypes {
-    fileRoutesByFullPath: FileRoutesByFullPath;
-    fullPaths: "/" | "/pokemon-dynamic-fetch" | "/pokemon-query" | "/pokemon-query-loader";
-    fileRoutesByTo: FileRoutesByTo;
-    to: "/" | "/pokemon-dynamic-fetch" | "/pokemon-query" | "/pokemon-query-loader";
-    id: "__root__" | "/" | "/pokemon-dynamic-fetch" | "/pokemon-query" | "/pokemon-query-loader";
-    fileRoutesById: FileRoutesById;
+  fileRoutesByFullPath: FileRoutesByFullPath
+  fullPaths:
+    '/' | '/pokemon-dynamic-fetch' | '/pokemon-query' | '/pokemon-query-loader'
+  fileRoutesByTo: FileRoutesByTo
+  to:
+    '/' | '/pokemon-dynamic-fetch' | '/pokemon-query' | '/pokemon-query-loader'
+  id:
+    | '__root__'
+    | '/'
+    | '/pokemon-dynamic-fetch'
+    | '/pokemon-query'
+    | '/pokemon-query-loader'
+  fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
-    IndexRoute: typeof IndexRoute;
-    PokemonDynamicFetchRoute: typeof PokemonDynamicFetchRoute;
-    PokemonQueryRoute: typeof PokemonQueryRoute;
-    PokemonQueryLoaderRoute: typeof PokemonQueryLoaderRoute;
+  IndexRoute: typeof IndexRoute
+  PokemonDynamicFetchRoute: typeof PokemonDynamicFetchRoute
+  PokemonQueryRoute: typeof PokemonQueryRoute
+  PokemonQueryLoaderRoute: typeof PokemonQueryLoaderRoute
 }
 
-declare module "@tanstack/react-router" {
-    interface FileRoutesByPath {
-        "/pokemon-query-loader": {
-            id: "/pokemon-query-loader";
-            path: "/pokemon-query-loader";
-            fullPath: "/pokemon-query-loader";
-            preLoaderRoute: typeof PokemonQueryLoaderRouteImport;
-            parentRoute: typeof rootRouteImport;
-        };
-        "/pokemon-query": {
-            id: "/pokemon-query";
-            path: "/pokemon-query";
-            fullPath: "/pokemon-query";
-            preLoaderRoute: typeof PokemonQueryRouteImport;
-            parentRoute: typeof rootRouteImport;
-        };
-        "/pokemon-dynamic-fetch": {
-            id: "/pokemon-dynamic-fetch";
-            path: "/pokemon-dynamic-fetch";
-            fullPath: "/pokemon-dynamic-fetch";
-            preLoaderRoute: typeof PokemonDynamicFetchRouteImport;
-            parentRoute: typeof rootRouteImport;
-        };
-        "/": {
-            id: "/";
-            path: "/";
-            fullPath: "/";
-            preLoaderRoute: typeof IndexRouteImport;
-            parentRoute: typeof rootRouteImport;
-        };
+declare module '@tanstack/react-router' {
+  interface FileRoutesByPath {
+    '/pokemon-query-loader': {
+      id: '/pokemon-query-loader'
+      path: '/pokemon-query-loader'
+      fullPath: '/pokemon-query-loader'
+      preLoaderRoute: typeof PokemonQueryLoaderRouteImport
+      parentRoute: typeof rootRouteImport
     }
+    '/pokemon-query': {
+      id: '/pokemon-query'
+      path: '/pokemon-query'
+      fullPath: '/pokemon-query'
+      preLoaderRoute: typeof PokemonQueryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pokemon-dynamic-fetch': {
+      id: '/pokemon-dynamic-fetch'
+      path: '/pokemon-dynamic-fetch'
+      fullPath: '/pokemon-dynamic-fetch'
+      preLoaderRoute: typeof PokemonDynamicFetchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+  }
 }
 
 const rootRouteChildren: RootRouteChildren = {
-    IndexRoute: IndexRoute,
-    PokemonDynamicFetchRoute: PokemonDynamicFetchRoute,
-    PokemonQueryRoute: PokemonQueryRoute,
-    PokemonQueryLoaderRoute: PokemonQueryLoaderRoute,
-};
+  IndexRoute: IndexRoute,
+  PokemonDynamicFetchRoute: PokemonDynamicFetchRoute,
+  PokemonQueryRoute: PokemonQueryRoute,
+  PokemonQueryLoaderRoute: PokemonQueryLoaderRoute,
+}
 export const routeTree = rootRouteImport
-    ._addFileChildren(rootRouteChildren)
-    ._addFileTypes<FileRouteTypes>();
+  ._addFileChildren(rootRouteChildren)
+  ._addFileTypes<FileRouteTypes>()

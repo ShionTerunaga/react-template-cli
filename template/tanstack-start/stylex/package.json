@@ -40,12 +40,12 @@
         "valibot": "^1.5.0"
     },
     "devDependencies": {
-        "@chromatic-com/storybook": "latest",
-        "@storybook/addon-a11y": "^10.6.9",
-        "@storybook/addon-docs": "^10.6.9",
-        "@storybook/addon-mcp": "^10.6.9",
-        "@storybook/addon-vitest": "^10.6.9",
-        "@storybook/tanstack-react": "^10.6.9",
+        "@chromatic-com/storybook": "^5.6.1",
+        "@storybook/addon-a11y": "11.0.2",
+        "@storybook/addon-docs": "11.0.2",
+        "@storybook/addon-mcp": "11.0.2",
+        "@storybook/addon-vitest": "11.0.2",
+        "@storybook/tanstack-react": "11.0.2",
         "@stylexjs/unplugin": "^0.19.1",
         "@tanstack/devtools-vite": "0.8.7",
         "@types/node": "^22.10.2",
@@ -55,7 +55,7 @@
         "@vitest/browser-playwright": "latest",
         "@vitest/coverage-v8": "latest",
         "playwright": "latest",
-        "storybook": "^10.6.9",
+        "storybook": "11.0.2",
         "typescript": "^6.0.2",
         "vite": "^8.4.0",
         "vitest": "latest"
