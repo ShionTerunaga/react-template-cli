@@ -61,7 +61,7 @@
     },
     "devDependencies": {
         "@changesets/changelog-github": "^0.5.1",
-        "@changesets/cli": "^3.0.3",
+        "@changesets/cli": "^3.2.0",
         "@tsconfig/node26": "^26.0.1",
         "@types/conf": "^3.0.3",
         "@types/node": "^26.5.0",
@@ -77,10 +77,10 @@
         "oxlint": "^1.58.0",
         "process": "^0.11.10",
         "stream-browserify": "^3.0.0",
-        "ts-loader": "^9.5.4",
+        "ts-loader": "^9.6.2",
         "tsconfig-paths": "^4.2.0",
         "typescript": "^7.0.2",
-        "vite": "^8.4.1"
+        "vite": "^8.4.4"
     },
     "preferGlobal": true,
     "engines": {
