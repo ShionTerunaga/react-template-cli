@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.3
+
+### Patch Changes
+
+- [`580f325`](https://github.com/ShionTerunaga/react-template-cli/commit/580f3255f25a6825a4c5f83b0dc2e20a8d7bed94)
+  Thanks [@ShionTerunaga](https://github.com/ShionTerunaga)! - Upgrade pacakges
+
 ## 0.4.2
 
 ### Patch Changes
