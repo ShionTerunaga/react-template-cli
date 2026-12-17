@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.2
+
+### Patch Changes
+
+- [`35b68f0`](https://github.com/ShionTerunaga/react-template-cli/commit/35b68f0f72069a0a8b288fb81df3a75d3c9ee7da)
+  Thanks [@ShionTerunaga](https://github.com/ShionTerunaga)! - release
+
 ## 0.4.1
 
 ### Patch Changes
