@@ -4,9 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  '@joshwooding/vite-plugin-react-docgen-typescript': 0.9.1
-
 importers:
 
   .:
@@ -1023,7 +1020,7 @@ packages:
   '@storybook/react-vite@11.0.7':
     resolution: {integrity: sha512-PRQPSV8ecc/Scfbpg+uKaCUZ2HnlQYOpaSMV6mTTlm/g3GKrR8XANU26/qg9DcEbYRMvjkR2sDdmgJp26c03rg==}
     peerDependencies:
-      '@joshwooding/vite-plugin-react-docgen-typescript': 0.9.1
+      '@joshwooding/vite-plugin-react-docgen-typescript': ^0.7.0
       react: ^18.0.0 || ^19.0.0
       react-docgen: ^8.0.2
       react-docgen-typescript: ^2.2.2
