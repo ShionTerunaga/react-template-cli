@@ -35,22 +35,5 @@ export const ja = {
             pokemonTitle: "SSRで取得したPokémon",
         },
     },
-    shared: {
-        error: {
-            http: {
-                returnNotFoundAPIUrl: "APIのURLが見つかりません",
-                returnNoPermission: "権限がありません",
-                returnBadRequest: "不正なリクエストです",
-                returnInternalServerError: "サーバーエラーです",
-            },
-            fetcher: {
-                returnNotSetAPIUrl: "APIのURLが設定されていません",
-                returnSchemeError: "スキームエラーが発生しました",
-                returnParseError: "データのパースに失敗しました",
-                returnFetchFunctionError: "フェッチ関数でエラーが発生しました",
-                returnUnknownError: "不明なエラーが発生しました",
-            },
-        },
-    },
     features: {},
 };

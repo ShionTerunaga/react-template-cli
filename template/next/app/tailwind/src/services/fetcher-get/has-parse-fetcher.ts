@@ -4,7 +4,7 @@ import { createNone, isNone } from "ts-utility-kit/option";
 import type { Result } from "ts-utility-kit/result";
 import { createOk, isErr } from "ts-utility-kit/result";
 import { fetcher } from "./fetcher";
-import type { FetcherError } from "@/shared/error/fetcher/fetcher-error";
+import type { FetcherError } from "@/shared/error/fetcher";
 
 export async function hasParseFetcher<T extends v.GenericSchema, S>({
     url,
