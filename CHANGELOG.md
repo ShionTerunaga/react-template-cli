@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.4
+
+### Patch Changes
+
+- [#19](https://github.com/ShionTerunaga/react-template-cli/pull/19)
+  [`d0be510`](https://github.com/ShionTerunaga/react-template-cli/commit/d0be51051692379ba1eb9f0109705b83d629b3cc)
+  Thanks [@ShionTerunaga](https://github.com/ShionTerunaga)! - Centralize HTTP
+  and fetcher error definitions in `shared/error/catalog.ts` across all React
+  templates. Derive error types and HTTP status mappings from the catalog while
+  preserving existing error codes and messages.
+
 ## 0.4.3
 
 ### Patch Changes
