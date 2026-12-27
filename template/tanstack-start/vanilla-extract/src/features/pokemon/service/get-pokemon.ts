@@ -10,7 +10,7 @@ import type { PokemonView } from "../model/model-view";
 export async function getPokemon(
     cache?: RequestCache,
 ): Promise<Result<Option<Array<PokemonView>>, FetcherError>> {
-    return await getPokemonByUrl(appConfig.pokemonApiUrl, cache);
+    return await getPokemonByUrl(appConfig.pokemonProxyUrl, cache);
 }
 
 export async function getPokemonByUrl(
